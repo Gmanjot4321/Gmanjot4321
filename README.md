@@ -22,9 +22,9 @@ Computing Science student at Douglas College. I recently completed a Cyber Risk 
 
 ## 🏆 Projects
 
-* [NovaNexus](https://github.com/Gmanjot4321/novanexus-space): A space-education web app with explorable 3D celestial bodies, real-time near-earth object tracking and an astronomical knowledge base. Built with React, TypeScript, Three.js and Supabase. [Live demo](https://novanexus-space.vercel.app/)
-* [GeoSass](https://github.com/Gmanjot4321/geosass-ai): Upload a photo and an AI works out where it was taken, then explains its clues in a sarcastic voiceover. Built with React, Express and Gemini. [Live demo](https://geosass-ai.onrender.com)
-* [LingoLive AI](https://github.com/Gmanjot4321/lingolive-ai): A language tutor with live voice conversation in nine languages and levels from A0 to C1. Built with React, Express, Gemini and Supabase. [Live demo](https://lingolive-ai.onrender.com)
+* [NovaNexus](https://github.com/Gmanjot4321/novanexus-space): A space-education web app with eight interactive labs: a 3D solar system, a relativity and time travel lab, a NASA telemetry hub, a live near-earth object radar and a narrated codex with quizzes. Built with React, TypeScript, Three.js and Supabase. [Live demo](https://novanexus-space.vercel.app/)
+* [GeoSass](https://github.com/Gmanjot4321/geosass-ai): Upload a photo and an AI works out where it was taken, pins the clues it found on the image and marks the spot on a satellite map, with a sarcastic voiceover and a chat to debate its answer. Built with React, Express and Gemini. [Live demo](https://geosass-ai.onrender.com)
+* [LingoLive AI](https://github.com/Gmanjot4321/lingolive-ai): A language tutor with live voice and chat practice in nine languages and levels from A0 to C1, plus an Academy (reading studio, phonetics, mock exams) and a progress dashboard. Built with React, Express, Gemini and Supabase. [Live demo](https://lingolive-ai.onrender.com)
 * **TransLink Reliability Tracker** (in progress): A Python and GitHub Actions pipeline that collects live TransLink bus data to measure how early or late buses really run, now scaling up to all 239 Metro Vancouver routes
 * [Conway's Game of Life](https://github.com/Gmanjot4321/Game-Of-Life): C++ implementation of the classic cellular automaton
 * [Student Record Management System](https://github.com/Gmanjot4321/Student-Record-Management): C++ console application for managing student records
