@@ -8,8 +8,7 @@ Computing Science student at Douglas College. I recently completed a Cyber Risk 
 
 * 🎓 Computing Science student (Associate of Science, Douglas College), finishing in December 2027
 * 💼 Completed a Cyber Risk Analyst co-op at Teck Resources, building automation and risk assessment tools, including an AI agent that lets any employee request a risk assessment
-* 🌱 Working through the NeetCode 150 to strengthen my Data Structures & Algorithms, and picking up new AI tools as I go
-* 🎯 Looking for Summer 2027 internships in software engineering, cybersecurity and risk, and building side projects for fun
+* 🎯 Interested in software engineering, cybersecurity and risk, and building side projects for fun
 
 ## 🛠️ Skills
 
