@@ -1,7 +1,6 @@
 # Hi, I'm Manjot
 
-I'm a Computing Science student at Douglas College in BC. I finished an eight-month Cyber Risk Analyst co-op at Teck Resources in August 2026, and I build my own projects outside of school.
-
+I'm a Computing Science student at Douglas College in BC. 
 **Portfolio:** [manjot-portfolio-six.vercel.app](https://manjot-portfolio-six.vercel.app)
 
 ## About me
