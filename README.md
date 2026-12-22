@@ -1,41 +1,42 @@
-# Hi there 👋, I'm Manjot Singh
+# Hi, I'm Manjot
 
-Computing Science student at Douglas College. I recently completed a Cyber Risk Analyst co-op at Teck Resources, and outside of that I build things across the stack, from C++ fundamentals to full-stack web apps. I like projects that ship somewhere real rather than sit half-finished.
+I'm a Computing Science student at Douglas College in BC. I finished an eight-month Cyber Risk Analyst co-op at Teck Resources in August 2026, and I build my own projects outside of school.
 
-🌐 **Portfolio:** [manjot-portfolio-six.vercel.app](https://manjot-portfolio-six.vercel.app)
+**Portfolio:** [manjot-portfolio-six.vercel.app](https://manjot-portfolio-six.vercel.app)
 
-## 🚀 About Me
+## About me
 
-* 🎓 Computing Science student (Associate of Science, Douglas College), finishing in December 2027
-* 💼 Completed a Cyber Risk Analyst co-op at Teck Resources, building automation and risk assessment tools, including an AI agent that lets any employee request a risk assessment
-* 🎯 Interested in software engineering, cybersecurity and risk, and building side projects for fun
+* Associate of Science in Computing Science, finishing in December 2027
+* At Teck I reviewed vendors and built tools for the cyber risk team, including one that took risk assessments from several days to under 30 minutes
+* I'm looking for roles in software, cybersecurity and risk
 
-## 🛠️ Skills
+## Projects
 
-* **Languages:** C++, Python, TypeScript/JavaScript, SQL
-* **Concepts:** Object-Oriented Programming, Data Structures & Algorithms, Recursion, STL, File I/O
-* **Web & Cloud:** React, Three.js, Next.js, Express, Supabase, REST APIs, Vercel, Render
-* **AI:** Google Gemini API
-* **Automation & GRC:** Power Apps, Power Automate, Power BI, Copilot Studio, Archer GRC, third-party risk assessment
-* **Tools:** Git, GitHub, GitHub Actions, VS Code, Linux, Unreal Engine 5
+### [Horror Hospital](https://github.com/Gmanjot4321/horror-hospital)
 
-## 🏆 Projects
+A third-person survival horror game made in Unreal Engine 5 with C++ and Blueprints. You have three fuses to find before your lantern runs out, and two monsters looking for you. One freezes in your light and the other hunts by sound. It was my final project for Game Development I and was picked as the best in the class.
 
-* [NovaNexus](https://github.com/Gmanjot4321/novanexus-space): A space-education web app with eight interactive labs: a 3D solar system, a relativity and time travel lab, a NASA telemetry hub, a live near-earth object radar and a narrated codex with quizzes. Built with React, TypeScript, Three.js and Supabase. [Live demo](https://novanexus-space.vercel.app/)
-* [GeoSass](https://github.com/Gmanjot4321/geosass-ai): Upload a photo and an AI works out where it was taken, pins the clues it found on the image and marks the spot on a satellite map, with a sarcastic voiceover and a chat to debate its answer. Built with React, Express and Gemini. [Live demo](https://geosass-ai.onrender.com)
-* [LingoLive AI](https://github.com/Gmanjot4321/lingolive-ai): A language tutor with live voice and chat practice in nine languages and levels from A0 to C1, plus an Academy (reading studio, phonetics, mock exams) and a progress dashboard. Built with React, Express, Gemini and Supabase. [Live demo](https://lingolive-ai.onrender.com)
-* **TransLink Reliability Tracker** (in progress): A Python and GitHub Actions pipeline that collects live TransLink bus data to measure how early or late buses really run, now scaling up to all 239 Metro Vancouver routes
-* [Conway's Game of Life](https://github.com/Gmanjot4321/Game-Of-Life): C++ implementation of the classic cellular automaton
-* [Student Record Management System](https://github.com/Gmanjot4321/Student-Record-Management): C++ console application for managing student records
+### TransLink Reliability Tracker
 
-## 📜 Certificates
+A Python pipeline that collects live bus data from TransLink every 10 minutes for all 239 Metro Vancouver bus routes, to see how early or late buses really run. So far they run slightly early more often than late. Still collecting data.
+
+### [GeoSass](https://github.com/Gmanjot4321/geosass-ai)
+
+Upload a photo and it works out where it was taken, marks the clues it used and drops a pin on a satellite map, with a sarcastic narrator you can argue with. Built with React, TypeScript, Express and the Gemini API. [Try it here](https://geosass-ai.onrender.com)
+
+## What I use
+
+* **Languages:** C++, Python, TypeScript, JavaScript, SQL
+* **Software:** React, Node.js, Express, Unreal Engine 5, Git, GitHub Actions, Linux, Supabase
+* **Risk and automation:** Power Apps, Power Automate, Power BI, Copilot Studio, Archer GRC, SecurityScorecard
+
+## Certificates
 
 * [Google Cybersecurity Professional Certificate](https://coursera.org/share/0b4506ef7434bba3c78be26061709852)
-* [Microsoft Power BI](https://www.udemy.com/certificate/UC-6c8c43be-563a-4d2f-84e2-e832e7022947/)
-* [Microsoft Copilot Studio](https://www.udemy.com/certificate/UC-adf2aa79-8951-45cd-a403-595dd44f8b4c/)
+* [Microsoft Power BI Desktop for Business Intelligence](https://www.udemy.com/certificate/UC-adf2aa79-8951-45cd-a403-595dd44f8b4c/)
+* [The Complete Microsoft Copilot Studio & AI Agents Bootcamp](https://www.udemy.com/certificate/UC-6c8c43be-563a-4d2f-84e2-e832e7022947/)
 
-## 📫 Contact Me
+## Contact
 
 * Email: [manjotg722@gmail.com](mailto:manjotg722@gmail.com)
 * LinkedIn: [linkedin.com/in/manjotsingh065](https://linkedin.com/in/manjotsingh065)
-* Portfolio: [manjot-portfolio-six.vercel.app](https://manjot-portfolio-six.vercel.app)
